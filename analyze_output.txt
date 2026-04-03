@@ -1,0 +1,45 @@
+﻿Analyzing scanner-mobile-app...                                 
+
+   info - Unnecessary use of multiple underscores - lib\app\router\app_router.dart:54:40 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\app\router\app_router.dart:67:40 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\app_button.dart:95:51 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\history\presentation\screens\history_screen.dart:63:37 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\history\presentation\widgets\empty_history_view.dart:19:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\history\presentation\widgets\empty_history_view.dart:25:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\history\presentation\widgets\history_item_card.dart:94:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\history\presentation\widgets\history_item_card.dart:112:46 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\permission\presentation\permission_screen.dart:36:24 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\permission\presentation\permission_screen.dart:131:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\permission\presentation\permission_screen.dart:141:40 - deprecated_member_use
+warning - Unused import: 'package:scanner_mobile_app/core/constants/app_colors.dart' - lib\features\scan\presentation\screens\scan_screen.dart:6:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\scan\presentation\screens\scan_screen.dart:249:31 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\scan\presentation\widgets\scan_line.dart:45:22 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\scan\presentation\widgets\scan_line.dart:57:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\scan\presentation\widgets\scan_line.dart:58:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\scan\presentation\widgets\scan_line.dart:60:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\scan\presentation\widgets\scan_line.dart:61:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\scan\presentation\widgets\scan_line.dart:67:51 - deprecated_member_use
+warning - Unused import: 'package:scanner_mobile_app/core/extensions/string_ext.dart' - lib\features\scan\presentation\widgets\scan_result_sheet.dart:7:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\scan\presentation\widgets\scan_result_sheet.dart:95:38 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\scan\presentation\widgets\scanner_controls.dart:52:27 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\scan\presentation\widgets\scanner_controls.dart:91:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\scan\presentation\widgets\scanner_controls.dart:94:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\splash\presentation\splash_screen.dart:80:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\splash\presentation\splash_screen.dart:103:45 - deprecated_member_use
+
+fvm : 26 issues found. (ran 
+in 2.3s)
+At line:1 char:1
++ fvm flutter analyze 
+--no-pub 2>&1 | Out-File 
+-FilePath "analyze_outpu ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~
+    + CategoryInfo          
+: Not    Specified: (26 
+issues found.     (ran in 
+2.3s):String) [], Rem    
+oteException
+    + FullyQualifiedErrorId 
+: Nat    iveCommandError
+ 
